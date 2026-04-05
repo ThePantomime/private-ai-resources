@@ -13,6 +13,8 @@ Private machine learning progress
 - [General Research](#general-research)
 - [Blogs](#blogs)
 - [Groups](#groups)
+- [Podcasts](#podcasts)
+- [Workshops](#workshops)
 - [Thanks](#thanks)
 
 # About
